@@ -27,6 +27,10 @@ local tsgo_config = {
   },
 }
 
+local copilot_config = {
+  enabled = true,
+}
+
 return {
   "neovim/nvim-lspconfig",
   opts = function(_, opts)
@@ -35,6 +39,8 @@ return {
     opts.servers.ts_ls = { enabled = false }
     opts.servers.vtsls = { enabled = false }
     opts.servers.tsgo = tsgo_config
-    opts.servers.copilot = { enabled = false }
+    opts.servers.copilot = copilot_config
+
+    opts.setup = opts.setup or {}
   end,
 }

@@ -86,9 +86,13 @@ return {
     },
 
     keymap = {
+      preset = "default",
+      ["<Enter>"] = { "fallback" },
+      ["<Tab>"] = { "fallback" },
+      ["<S-Tab>"] = { "fallback" },
+      ["<C-y>"] = { "select_and_accept" },
       ["<C-e>"] = { "select_prev", "fallback" },
       ["<C-n>"] = { "select_next", "fallback" },
-      ["<C-i>"] = { "select_and_accept", "fallback" },
     },
   },
   ---@param opts blink.cmp.Config | { sources: { compat: string[] } }
